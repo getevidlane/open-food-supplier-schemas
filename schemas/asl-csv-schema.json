@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://getevidlane.com/schemas/asl-csv-schema.json",
+  "title": "Approved Supplier List (ASL) Record Schema",
+  "description": "Baseline audit-ready schema for food manufacturing Approved Supplier Registers aligned with SQF Edition 9 (2.3.4), BRCGS Issue 9 (3.5.1), and FDA FSMA 21 CFR 117.",
+  "type": "object",
+  "required": [
+    "supplier_id",
+    "supplier_legal_name",
+    "manufacturing_site_address",
+    "material_category",
+    "risk_tier",
+    "approval_status",
+    "gfsi_scheme_or_audit_type",
+    "certificate_expiry_date",
+    "emergency_recall_contact_24_7"
+  ],
+  "properties": {
+    "supplier_id": { "type": "string", "minLength": 1 },
+    "supplier_legal_name": { "type": "string", "minLength": 1 },
+    "manufacturing_site_address": {
+      "type": "string",
+      "description": "Physical manufacturing facility address (not broker or corporate HQ)."
+    },
+    "material_category": { "type": "string" },
+    "risk_tier": { "type": "string", "enum": ["High", "Medium", "Low"] },
+    "approval_status": {
+      "type": "string",
+      "enum": ["Approved", "Conditional", "Suspended", "Pending"]
+    },
+    "gfsi_scheme_or_audit_type": {
+      "type": "string",
+      "description": "e.g., SQF, BRCGS, FSSC 22000, PrimusGFS, Second-Party Audit"
+    },
+    "certificate_expiry_date": { "type": "string", "format": "date" },
+    "allergen_declaration_status": { "type": "string", "enum": ["Current", "Expired", "Missing", "N/A"] },
+    "clog_status": { "type": "string", "enum": ["Current", "Expired", "Missing", "N/A"] },
+    "emergency_recall_contact_24_7": { "type": "string", "minLength": 5 },
+    "last_qa_review_date": { "type": "string", "format": "date" },
+    "qa_reviewer_name": { "type": "string" }
+  }
+}

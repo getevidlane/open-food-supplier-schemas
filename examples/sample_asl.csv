@@ -1,0 +1,6 @@
+supplier_id,supplier_legal_name,manufacturing_site_address,material_category,risk_tier,approval_status,gfsi_scheme_or_audit_type,certificate_expiry_date,allergen_declaration_status,clog_status,emergency_recall_contact_24_7,last_qa_review_date,qa_reviewer_name
+SUP-001,Midwest Egg Pasteurization Co.,1200 Industrial Pkwy Des Moines IA 50309,Liquid Pasteurized Whole Egg,High,Approved,SQF Edition 9,2027-04-15,Current,Current,+1-515-555-0199,2026-04-16,QA Lead
+SUP-002,Pacific Barrier Films Inc.,450 Harbor Way Tacoma WA 98421,Retort Pouch Primary Film,Medium,Approved,BRCGS Packaging Issue 6,2027-02-28,N/A,Current,+1-253-555-0142,2026-03-01,QA Lead
+SUP-003,Valley Spice & Seasoning LLC,880 Commerce Rd Fresno CA 93706,Dry Spice Blends,High,Conditional,FSSC 22000,2026-11-30,Current,Missing,+1-559-555-0177,2026-05-10,PCQI Reviewer
+SUP-004,Great Lakes Dairy Ingredients,310 Creamery Ln Madison WI 53703,Whey Protein Concentrate,High,Approved,SQF Edition 9,2027-08-01,Current,Current,+1-608-555-0118,2026-08-02,QA Lead
+SUP-005,Atlantic Sea Salt Works,75 Port Blvd Portland ME 04101,Food-Grade Granulated Salt,Low,Approved,Second-Party Desktop Audit,2028-01-15,N/A,Current,+1-207-555-0164,2026-01-20,QA Coordinator

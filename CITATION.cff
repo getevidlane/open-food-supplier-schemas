@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these open food supplier compliance schemas, please cite them as below."
+title: "Evidlane Open Food Supplier Compliance Schemas (ASL & FSMA 204 KDE) — 2027 Edition"
+version: "1.0.0"
+date-released: "2026-12-23"
+url: "https://getevidlane.com/tools/approved-supplier-list-template"
+authors:
+  - name: "Evidlane Compliance Research"
+    website: "https://getevidlane.com"
+license: MIT
+keywords:
+  - food-safety
+  - approved-supplier-list
+  - sqf-edition-9
+  - fsma-204
+  - brcgs
+  - json-schema

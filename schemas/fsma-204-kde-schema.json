@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://getevidlane.com/schemas/fsma-204-kde-schema.json",
+  "title": "FDA FSMA 204 Receiving CTE Key Data Elements (KDE) Schema",
+  "description": "Reference JSON Schema for Food Traceability List (FTL) receiving Key Data Elements under 21 CFR Part 1 Subpart S.",
+  "type": "object",
+  "required": [
+    "traceability_lot_code",
+    "ftl_food_description",
+    "quantity",
+    "unit_of_measure",
+    "immediate_previous_source",
+    "receiving_location_identifier",
+    "date_received",
+    "traceability_lot_code_source",
+    "reference_document_type",
+    "reference_document_number"
+  ],
+  "properties": {
+    "traceability_lot_code": { "type": "string", "minLength": 1 },
+    "ftl_food_description": { "type": "string", "minLength": 1 },
+    "quantity": { "type": "number", "minimum": 0 },
+    "unit_of_measure": { "type": "string", "minLength": 1 },
+    "immediate_previous_source": { "type": "string", "minLength": 1 },
+    "receiving_location_identifier": { "type": "string", "minLength": 1 },
+    "date_received": { "type": "string", "format": "date" },
+    "traceability_lot_code_source": { "type": "string", "minLength": 1 },
+    "reference_document_type": { "type": "string", "enum": ["BOL", "ASN", "Invoice", "PO", "Other"] },
+    "reference_document_number": { "type": "string", "minLength": 1 }
+  }
+}
