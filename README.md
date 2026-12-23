@@ -4,8 +4,12 @@
 
 Open JSON Schemas and a zero-dependency static CSV header validator for **Approved Supplier List (ASL)** registers and **FDA FSMA 204 Key Data Elements (KDEs)**.
 
-- **Software DOI:** `10.5281/zenodo.25549229` ([Cite via Zenodo](https://doi.org/10.5281/zenodo.25549229))
-- **Companion 2027 Benchmark Report DOI:** `10.5281/zenodo.25548844` ([Read on Zenodo](https://doi.org/10.5281/zenodo.25548844))
+- **Software DOI (Zenodo):** `10.5281/zenodo.25549229` ([Cite via Zenodo](https://doi.org/10.5281/zenodo.25549229))
+- **2027 Compliance Software Benchmark Report (Zenodo):** `10.5281/zenodo.25548844` ([Read on Zenodo](https://doi.org/10.5281/zenodo.25548844))
+- **Food & Packaging Sector Compliance Matrix (Figshare):** `10.6084/m9.figshare.35471443` ([View on Figshare](https://doi.org/10.6084/m9.figshare.35471443))
+- **Food Safety Compliance QA Corpus (Hugging Face):** `10.57967/hf/12720` ([View on Hugging Face](https://doi.org/10.57967/hf/12720))
+- **Food Safety & Supplier Compliance Benchmark (Kaggle):** `10.34740/kaggle/dsv/24814326` ([View on Kaggle](https://doi.org/10.34740/kaggle/dsv/24814326))
+- **2027 SQF & FSMA 204 Pocket Guide Archive (Internet Archive):** [View Archive](https://archive.org/details/evidlane-2027-sqf-fsma204-supplier-verification-guide)
 
 Designed as a lightweight technical standard aligned with:
 - **SQF Code Edition 9** ([Clause 2.3.4 Guide](https://getevidlane.com/blog/sqf-edition-9-supplier-approval-guide))
