@@ -1,6 +1,11 @@
 # Evidlane Open Food Supplier Schemas (2027 Edition)
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25549229.svg)](https://doi.org/10.5281/zenodo.25549229)
+
 Open JSON Schemas and a zero-dependency static CSV header validator for **Approved Supplier List (ASL)** registers and **FDA FSMA 204 Key Data Elements (KDEs)**.
+
+- **Software DOI:** `10.5281/zenodo.25549229` ([Cite via Zenodo](https://doi.org/10.5281/zenodo.25549229))
+- **Companion 2027 Benchmark Report DOI:** `10.5281/zenodo.25548844` ([Read on Zenodo](https://doi.org/10.5281/zenodo.25548844))
 
 Designed as a lightweight technical standard aligned with:
 - **SQF Code Edition 9** ([Clause 2.3.4 Guide](https://getevidlane.com/blog/sqf-edition-9-supplier-approval-guide))
